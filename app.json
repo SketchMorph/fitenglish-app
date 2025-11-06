@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "FITenglish",
+    "slug": "fitenglish",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "scheme": [
+      "fitenglish",
+      "pventcbzadafkdsapnpu"
+    ],
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.fitenglish",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "학습을 위해 음성 녹음이 필요합니다."
+      }
+    },
+    "android": {
+      "package": "com.yourcompany.fitenglish",
+      "versionCode": 1,
+      "permissions": [
+        "INTERNET",
+        "RECORD_AUDIO"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "EXPO_PUBLIC_API_HOST": "https://fitenglish-server.onrender.com",
+      "eas": {
+        "projectId": "c77ac073-1227-4271-94ca-e25af04bc7a0"
+      }
+    },
+    "plugins": [
+      "expo-web-browser"
+    ]
+  }
+}
